@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frigora — Confidentialité & Suppression de compte</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f2f7f4; color: #111827; line-height: 1.65; }
+    header { background: linear-gradient(135deg, #0d9468, #047857); color: #fff; padding: 36px 20px; text-align: center; }
+    header h1 { margin: 0 0 8px; font-size: 2rem; }
+    nav { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+    nav a { background: #fff; color: #047857; text-decoration: none; font-weight: 600; padding: 8px 16px; border-radius: 999px; font-size: 14px; }
+    main { max-width: 820px; margin: 24px auto 48px; padding: 0 16px; display: grid; gap: 20px; }
+    section { background: #fff; border: 1px solid #d1e7dd; border-radius: 16px; padding: 24px; }
+    h2 { margin-top: 0; color: #065f46; border-bottom: 2px solid #e6f6ef; padding-bottom: 8px; }
+    .box { background: #e6f6ef; border-left: 4px solid #0d9468; padding: 14px; border-radius: 8px; margin: 12px 0; }
+    .btn { display: inline-block; margin-top: 8px; background: #0d9468; color: #fff; text-decoration: none; font-weight: 600; padding: 10px 16px; border-radius: 8px; }
+    footer { text-align: center; padding: 20px; color: #4b5563; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Frigora</h1>
+    <p>Politique de confidentialité & Suppression de compte — Développée par <strong>Ruben De Sousa</strong></p>
+    <nav>
+      <a href="#suppression-compte">Suppression de compte</a>
+      <a href="#confidentialite">Politique de confidentialité</a>
+    </nav>
+  </header>
+  <main>
+    <section id="suppression-compte">
+      <h2>Suppression de compte et des données — Frigora</h2>
+      <p>L'application mobile <strong>Frigora</strong> (développée par <strong>Ruben De Sousa</strong>) permet à tout utilisateur de supprimer définitivement son compte et toutes ses données associées à tout moment.</p>
+      <h3>Méthode 1 — Depuis l'application Frigora</h3>
+      <ul>
+        <li>Ouvrez l'application <strong>Frigora</strong> sur votre téléphone Android.</li>
+        <li>Allez dans l'onglet <strong>Paramètres</strong>.</li>
+        <li>Appuyez sur <strong>« Effacer mes données »</strong> et confirmez.</li>
+      </ul>
+      <h3>Méthode 2 — Demande par e-mail (même sans l'application)</h3>
+      <div class="box">
+        Envoyez un e-mail avec l'objet <strong>« Suppression de compte Frigora »</strong> en indiquant l'adresse e-mail de votre compte Google utilisé dans l'application :<br />
+        <a class="btn" href="mailto:RubenDesousa@gmx.fr?subject=Suppression%20de%20compte%20Frigora">RubenDesousa@gmx.fr</a>
+        <p style="margin:8px 0 0;font-size:14px;">Délai de traitement : sous 7 jours maximum.</p>
+      </div>
+      <h3>Données supprimées et conservation</h3>
+      <ul>
+        <li><strong>Données supprimées :</strong> nom, adresse e-mail, identifiant Firebase, inventaire du frigo/placard/congélateur, préférences alimentaires, listes de courses et compte d'authentification.</li>
+        <li><strong>Données éphémères :</strong> les photos de scan IA ne sont analysées que le temps de la requête et ne sont pas conservées.</li>
+        <li><strong>Données conservées :</strong> aucune donnée personnelle n'est conservée après la suppression.</li>
+      </ul>
+    </section>
+    <section id="confidentialite">
+      <h2>Politique de confidentialité — Frigora</h2>
+      <p><strong>Responsable :</strong> Ruben De Sousa — <a href="mailto:RubenDesousa@gmx.fr">RubenDesousa@gmx.fr</a></p>
+      <ul>
+        <li><strong>Compte (Google Sign-In / OAuth) :</strong> nom, e-mail et identifiant unique pour la connexion et la synchronisation du foyer.</li>
+        <li><strong>Données frigo (Cloud Firestore) :</strong> aliments, dates de péremption, listes de courses et préférences alimentaires.</li>
+        <li><strong>Caméra / Photos & Micro (facultatifs) :</strong> utilisés uniquement lorsque vous lancez un scan (code-barres / IA) ou une dictée vocale.</li>
+        <li><strong>Sécurité :</strong> toutes les données sont chiffrées en transit (HTTPS/TLS) et ne sont jamais vendues ni partagées à des tiers publicitaires.</li>
+      </ul>
+    </section>
+  </main>
+  <footer>© 2026 Ruben De Sousa — Frigora • <a href="mailto:RubenDesousa@gmx.fr">RubenDesousa@gmx.fr</a></footer>
+</body>
+</html>
